@@ -1,7 +1,7 @@
-[![Tests](https://github.com/USERNAME/REPO/actions/workflows/python-app.yml/badge.svg)](https://github.com/USERNAME/REPO/actions/workflows/python-app.yml)
-[![Manual workflow](https://github.com/USERNAME/REPO/actions/workflows/manual.yml/badge.svg)](https://github.com/USERNAME/REPO/actions/workflows/manual.yml)
-[![Coverage](https://github.com/USERNAME/REPO/actions/workflows/coverage.yml/badge.svg)](https://github.com/USERNAME/REPO/actions/workflows/coverage.yml)
-[![Multiple jobs](https://github.com/USERNAME/REPO/actions/workflows/multi_jobs.yml/badge.svg)](https://github.com/USERNAME/REPO/actions/workflows/multi_jobs.yml)
+[![Tests](https://github.com/Hlib221/testing_kn42/actions/workflows/python-app.yml/badge.svg)](https://github.com/Hlib221/testing_kn42/actions/workflows/python-app.yml)
+[![Manual workflow](https://github.com/Hlib221/testing_kn42/actions/workflows/manual.yml/badge.svg)](https://github.com/Hlib221/testing_kn42/actions/workflows/manual.yml)
+[![Coverage](https://github.com/Hlib221/testing_kn42/actions/workflows/coverage.yml/badge.svg)](https://github.com/Hlib221/testing_kn42/actions/workflows/coverage.yml)
+[![Multiple jobs](https://github.com/Hlib221/testing_kn42/actions/workflows/multi_jobs.yml/badge.svg)](https://github.com/Hlib221/testing_kn42/actions/workflows/multi_jobs.yml)
 
 # Тестування ПС та К — КН-42
 **Студент:** Бейгул Володимир, група КН-42
