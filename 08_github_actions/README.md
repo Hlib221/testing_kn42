@@ -17,7 +17,7 @@
    - `actions/checkout` завантажує код, `actions/setup-python` встановлює Python;
    - `pip install ...` встановлює залежності, `flake8` перевіряє синтаксис, `pytest` запускає тести.
 
-![Workflow у вкладці Actions](./pictures/actions_list.png)
+Усі запуски: [вкладка Actions](https://github.com/Hlib221/testing_kn42/actions).
 
 #### 2. Редагування Workflow
 Додано крок, який запускає Python-файл лабораторної, і ⭐ крок, який запускає програму з попередніх занять ([`lab.py`](./lab.py), клас `Student` з ООП), та інтеграційні тести з попередньої роботи:
@@ -33,7 +33,7 @@
 ```
 Крок тестів запускає тести всіх чотирьох попередніх робіт (`01_general_and_unittest` … `04_integration_testing`). Також додано кроки покриття коду (`coverage run`, `coverage xml`), а окремий Workflow **Coverage** ([`coverage.yml`](../.github/workflows/coverage.yml)) перевіряє поріг покриття 90%. Звіт зберігається як артефакт `coverage-report`, а за наявності секрету `CODECOV_TOKEN` відсилається в Codecov.
 
-![Результат Tests](./pictures/tests_run.png)
+Запуски: [Tests](https://github.com/Hlib221/testing_kn42/actions/workflows/python-app.yml) — усі завершились успішно ✅.
 
 #### 3. Запуск вручну та за розкладом (cron)
 Файл [`.github/workflows/manual.yml`](../.github/workflows/manual.yml):
@@ -55,7 +55,7 @@ on:
 - параметр `name` передається в програму: `python lab.py "${{ github.event.inputs.name }}"`;
 - ⭐ розклад `0 14 * * 3` означає **щосереди о 14:00 UTC** (перевірено на crontab.guru). Workflow виконано один раз, щоб не витрачати безкоштовні хвилини.
 
-![Ручний запуск з параметром](./pictures/manual_run.png)
+Запуски: [Manual workflow](https://github.com/Hlib221/testing_kn42/actions/workflows/manual.yml).
 
 #### 4. Кілька Workflow та кілька завдань
 - ⭐ У репозиторії чотири файли в `.github/workflows/`, тому у вкладці `Actions` видно чотири Workflow: **Tests**, **Coverage**, **Manual workflow**, **Multiple jobs**.
@@ -78,7 +78,7 @@ jobs:
       - name: Second
         run: echo "Second job ..."
 ```
-![Кілька завдань](./pictures/multi_jobs.png)
+Запуски: [Multiple jobs](https://github.com/Hlib221/testing_kn42/actions/workflows/multi_jobs.yml).
 
 #### 5. Умови `if`
 ⭐ Власні умови:
@@ -102,10 +102,12 @@ manual_only:
 ```
 Пропущені кроки й завдання позначаються у вкладці `Actions` сірим значком ⊘.
 
-![Пропущений крок](./pictures/if_skipped.png)
 
 #### 6. Бейджі та статуси
-Бейджі отримано через `Actions -> Workflow -> ... -> Create status badge` і вставлено в перший рядок [головного README](../README.md).
+Бейджі отримано через `Actions -> Workflow -> ... -> Create status badge` і вставлено в перший рядок [головного README](../README.md):
+
+[![Tests](https://github.com/Hlib221/testing_kn42/actions/workflows/python-app.yml/badge.svg)](https://github.com/Hlib221/testing_kn42/actions/workflows/python-app.yml)
+[![Coverage](https://github.com/Hlib221/testing_kn42/actions/workflows/coverage.yml/badge.svg)](https://github.com/Hlib221/testing_kn42/actions/workflows/coverage.yml)
 
 ---
 ### Висновок:
